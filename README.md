@@ -54,4 +54,8 @@ The browser preview uses lexical BM25 retrieval. Generated answers in the full b
 
 I’m interested in software engineering and AI engineering opportunities, and in open-source work where I can learn through careful implementation and review.
 
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/chaitanyapatnana/) · [Email](mailto:chaitanyapatnana14@gmail.com)
+
 [Browse my projects](https://github.com/patnanachaitanya?tab=repositories) · [View Evidence Assistant](https://github.com/patnanachaitanya/evidence-assistant)
