@@ -1,27 +1,39 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./light.svg">
-  <img alt="Professional profile overview with an abstract dot-matrix portrait" src="./light.svg" width="100%">
+  <img alt="Chaitanya Patnana — Python, AI systems, and backend engineering" src="./light.svg" width="100%">
 </picture>
 
-# Python & AI | Software Engineering
+# Chaitanya Patnana
+### Python · AI systems · backend engineering
 
-I’m an aspiring software engineer focused on Python and AI. I’m interested in building useful applications, learning through open-source collaboration, and developing strong software engineering fundamentals.
+I’m building toward AI engineering through hands-on Python projects. I’m especially interested in making retrieval systems useful and measurable, and in the backend engineering that helps them run reliably.
 
-## About me
+## Featured project
 
-- **Career focus** — Python software engineering and AI applications
-- **Learning interests** — Backend development, machine learning fundamentals, and testing
-- **Collaboration** — Open-source contributions, code reviews, and clear documentation
+### [Evidence Assistant](https://github.com/patnanachaitanya/evidence-assistant)
 
-## Areas of focus
+A citation-first company knowledge portal and document question-answering backend.
 
-| Area | Interests |
-| --- | --- |
-| Software engineering | Python applications, APIs, maintainable code |
-| AI | Machine learning fundamentals and practical AI tools |
-| Development practice | Testing, documentation, and collaborative workflows |
+- **Portal preview:** department-filtered BM25 search, source citations, and document upload/removal over fictional company guides.
+- **RAG backend:** document ingestion, embeddings, PostgreSQL with pgvector, hybrid retrieval, reranking, Redis semantic caching, Celery workers, and streaming answers.
+- **Evaluation:** retrieval metrics including hit@K and MRR, plus latency reporting.
+- **Run locally:** Docker Compose configuration for the portal, API, PostgreSQL, Redis, and worker.
 
-## Connect
+The browser preview uses lexical BM25 retrieval. Generated answers in the full backend require an OpenAI-compatible API key.
 
-Explore my repositories on [GitHub](https://github.com/patnanachaitanya).
+## Areas I’m building in
+
+- **AI systems:** RAG, embeddings, hybrid search, reranking, and evaluation
+- **Backend:** Python, FastAPI, PostgreSQL, Redis, background jobs, and APIs
+- **Engineering practice:** tests, CI, structured logging, documentation, and debugging
+
+## Technology
+
+**Languages:** Python, SQL, JavaScript/TypeScript  
+**AI & retrieval:** RAG, embeddings, pgvector, BM25, rerankers, evaluation  
+**Backend & tools:** FastAPI, PostgreSQL, Redis, Celery, Docker, pytest, Ruff, GitHub Actions
+
+I’m interested in software engineering and AI engineering opportunities, and in open-source work where I can learn through careful implementation and review.
+
+[Browse my projects](https://github.com/patnanachaitanya?tab=repositories) · [View Evidence Assistant](https://github.com/patnanachaitanya/evidence-assistant)
